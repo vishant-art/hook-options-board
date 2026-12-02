@@ -29,7 +29,8 @@ const hold = parseFloat(opt('--hold', '0.8'));
 const asJson = args.includes('--json');
 if (!beatsArg) { console.error('Missing --beats. See --help.'); process.exit(1); }
 
-const raw = readFileSync(file, 'utf8');
+let raw;
+try { raw = readFileSync(file, 'utf8'); } catch (e) { console.error(`Cannot read ${file}: ${e.code || e.message}`); process.exit(1); }
 let words = [];
 try {
   const j = JSON.parse(raw);
@@ -48,6 +49,7 @@ words = words.map(w => ({ word: String(w.word).trim(), n: norm(w.word), start: +
 for (let i = 0; i < words.length; i++) if (words[i].end === undefined || isNaN(words[i].end)) words[i].end = words[i + 1] ? words[i + 1].start : words[i].start + 0.3;
 
 const beats = beatsArg.split('|').map(s => s.trim()).filter(Boolean);
+if (!beats.length) { console.error('--beats has no phrases. Example: --beats "Meet the|Forest"'); process.exit(1); }
 let idx = 0;
 const out = [];
 for (const phrase of beats) {

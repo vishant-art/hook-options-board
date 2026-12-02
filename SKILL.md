@@ -75,7 +75,7 @@ Do not reuse a device from an earlier ad of the same brand unless the client ask
 ### 4. Render real frames
 
 Build each frame on the actual clip frame at that timecode, at full size, then scale down for the board. Use the real fonts and colours. Check each full-size frame for:
-- the text inside the platform safe zone (keep clear of the top 12 to 14% and the bottom 20%, and of the right-side buttons);
+- the text inside the platform safe zone (as a rough guide, keep clear of the top 14% and the bottom 20%, and of the right-side buttons; on Reels the caption and buttons can cover more of the bottom, so check against the platform's current safe-zone overlay);
 - the face, the product and any hands left clear;
 - text readable at phone size against the actual background (add a soft glow or a solid tag if not, never a heavy dark box unless the brand uses one).
 
@@ -123,7 +123,7 @@ Frames go in a 4 or 5 column grid on desktop and 2 or 3 on a phone. The page nee
 
 ## Worked example (made-up brand)
 
-Example brand: Fernwood Kids, a reversible cotton blanket printed with foxes, pine trees and a crescent moon. Line: "Meet the Forest Friends blanket" (2.6 s), plus a 0.8 s hold.
+Example brand: Fernwood Kids, a reversible cotton blanket printed with foxes, pine trees and a crescent moon. Line: "Meet the Forest Friends blanket" (1.8 s spoken, plus a 0.8 s hold, so 2.6 s in all).
 
 Word timing (example): Meet 0.00 · the 0.18 · Forest 0.32 · Friends 0.78 · blanket 1.30 · end 1.80.
 
